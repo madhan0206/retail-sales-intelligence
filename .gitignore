@@ -1,0 +1,58 @@
+data/raw/*
+data/processed/*
+!data/processed/cleaning_summary.json
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment variables / secrets
+.env
+.streamlit/secrets.toml
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Testing / cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Generated temp files
+*.log
+*.tmp
+
+# Raw/large local database & dataset notes:
+# Keep processed data out if huge, or commit lightweight sample?
+# For Streamlit Community Cloud deployment, see README.md.
+# By default, ignore raw Excel if over 50MB; Online Retail.xlsx is ~23MB.
+data/raw/*.zip
+data/processed/*.db-journal
