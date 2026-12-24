@@ -1,5 +1,7 @@
 # Retail Sales Intelligence & Business Insights Platform
+[![Live Demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://retail-sales-intelligence-fgnhmaxxvlbxnz6ac3zxw7.streamlit.app/)
 
+**GitHub:** https://github.com/madhan0206/retail-sales-intelligence
 An interactive retail business intelligence dashboard built with **Python, Pandas, NumPy, SQL, SQLite, Streamlit, Plotly, and Matplotlib** using the authentic **UCI Online Retail** dataset.
 
 Designed as a clean, modular, intermediate-level final-year B.Tech CSE (Data Science) portfolio project — easy to understand, audit, and explain in technical interviews.
